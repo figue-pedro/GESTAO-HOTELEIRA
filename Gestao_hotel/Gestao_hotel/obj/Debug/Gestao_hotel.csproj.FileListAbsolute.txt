@@ -1,0 +1,6 @@
+C:\Users\AG\Desktop\Projeto de C#\Gestao_hotel\Gestao_hotel\bin\Debug\Gestao_hotel.exe.config
+C:\Users\AG\Desktop\Projeto de C#\Gestao_hotel\Gestao_hotel\bin\Debug\Gestao_hotel.exe
+C:\Users\AG\Desktop\Projeto de C#\Gestao_hotel\Gestao_hotel\bin\Debug\Gestao_hotel.pdb
+C:\Users\AG\Desktop\Projeto de C#\Gestao_hotel\Gestao_hotel\obj\Debug\Gestao_hotel.csprojResolveAssemblyReference.cache
+C:\Users\AG\Desktop\Projeto de C#\Gestao_hotel\Gestao_hotel\obj\Debug\Gestao_hotel.exe
+C:\Users\AG\Desktop\Projeto de C#\Gestao_hotel\Gestao_hotel\obj\Debug\Gestao_hotel.pdb
